@@ -1,0 +1,20 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://www.sonhomeueventos.com.br/sitemap.xml
+
+# Crawl-delay (opcional - reduz carga do servidor)
+Crawl-delay: 1
+
+# Disallow arquivos desnecessários
+Disallow: /js/
+Disallow: /css/
+Disallow: /*.js$
+Disallow: /*.css$
+
+# Allow important directories
+Allow: /fotos/
+Allow: /src/
+Allow: /imginfra/
+Allow: /imgpack/
