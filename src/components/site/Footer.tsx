@@ -2,7 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { Facebook, Instagram, MapPin, MessageCircle, Phone } from "lucide-react";
 import { menu, site, whatsappLink } from "@/config/site";
 import { Logo } from "./Logo";
-import weberLogo from "@/assets/weber-logo.png.asset.json";
+import weberLogoUrl from "@/assets/weber-logo.webp";
 
 export function Footer() {
   return (
@@ -102,7 +102,7 @@ export function Footer() {
             <span className="text-[0.6rem] tracking-[0.3em] text-muted-foreground uppercase">
               Desenvolvido por
             </span>
-            <img src={weberLogo.url} alt="Weber Developer" className="h-5 w-auto" />
+            <img src={weberLogoUrl} alt="Weber Developer" className="h-5 w-auto" />
           </a>
         </div>
       </div>

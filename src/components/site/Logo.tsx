@@ -1,11 +1,11 @@
 import { cn } from "@/lib/utils";
-import logoAsset from "@/assets/logo-sm.png.asset.json";
+import logoUrl from "@/assets/logo-sm.webp";
 
 export function Logo({ light = false, className }: { light?: boolean; className?: string }) {
   return (
     <span className={cn("flex items-center gap-3", className)}>
       <img
-        src={logoAsset.url}
+        src={logoUrl}
         alt="Sonho Meu Eventos"
         className={cn(
           "h-12 w-12 shrink-0 object-contain sm:h-14 sm:w-14",
