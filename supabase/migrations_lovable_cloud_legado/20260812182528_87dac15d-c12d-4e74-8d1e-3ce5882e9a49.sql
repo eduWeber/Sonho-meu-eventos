@@ -1,0 +1,1 @@
+ALTER TABLE public.fotos ADD COLUMN storage_path text;
